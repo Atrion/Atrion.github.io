@@ -11,7 +11,7 @@ plugins:
   - jekyll-sitemap
 author: "Marc MacArthur"
 permalink: /:title/
-google_analytics: "" # Add your GA ID later
+google_analytics: "G-N101NENS17" # GA4 property blog.fromgravelhill.ca (loaded by /assets/js/analytics.js)
 markdown: kramdown
 kramdown:
   input: GFM

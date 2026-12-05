@@ -27,6 +27,7 @@
 
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
 
+  <script src="{{ '/assets/js/analytics.js' | relative_url }}" defer></script>
 </head>
 <body>
 
@@ -71,7 +72,7 @@
 <footer>
   <p>
     © {{ "now" | date: "%Y" }} Marc MacArthur. All rights reserved.<br>
-    From Gravel Hill Enterprises • Logo design by Marc MacArthur
+    <a href="https://fromgravelhill.ca/">From Gravel Hill Enterprises</a> • Logo design by Marc MacArthur
   </p>
 
   <nav class="footer-links" aria-label="Footer navigation">
@@ -80,6 +81,8 @@
     <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     <span aria-hidden="true">·</span>
     <a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a>
+    <span aria-hidden="true">·</span>
+    <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
   </nav>
 </footer>
 
